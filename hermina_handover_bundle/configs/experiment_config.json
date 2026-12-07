@@ -1,0 +1,24 @@
+{
+  "DATA_FILE": "Review_Hermina.csv",
+  "SPLIT_SEED": 42,
+  "TRAIN_SIZE": 0.7,
+  "VAL_SIZE": 0.15,
+  "TEST_SIZE": 0.15,
+  "SEEDS": [
+    42,
+    123,
+    2026
+  ],
+  "MODEL_CHECKPOINT": "indobenchmark/indobert-base-p1",
+  "AUGMENT_RATIO": 0.3,
+  "TOKEN_DROPOUT_PROB": 0.08,
+  "MAX_LENGTH_BILSTM": 128,
+  "MAX_LENGTH_BERT": 192,
+  "BILSTM_BATCH_SIZE": 64,
+  "BILSTM_EPOCHS": 12,
+  "BERT_BATCH_SIZE": 16,
+  "BERT_EPOCHS": 4,
+  "LEARNING_RATE_BILSTM": 0.001,
+  "LEARNING_RATE_BERT": 2e-05,
+  "EARLY_STOPPING_PATIENCE": 3
+}

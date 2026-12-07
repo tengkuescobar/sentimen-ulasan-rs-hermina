@@ -1,0 +1,7 @@
+audit_item,row_count
+initial_rows,5000
+invalid_or_missing_stars_removed,0
+empty_text_removed,1078
+conflicting_duplicate_rows_removed,16
+exact_duplicate_rows_removed,62
+final_clean_rows,3843

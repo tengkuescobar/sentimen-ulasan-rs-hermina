@@ -1,0 +1,9 @@
+{
+  "selected_model": "indobert",
+  "augmentation": "aug",
+  "selected_experiment_id": "indobert_aug_seed2026",
+  "selection_metric": "mean_validation_macro_f1 across seeds",
+  "mean_validation_macro_f1": 0.6631458601143473,
+  "selected_seed_validation_macro_f1": 0.6704331827032711,
+  "test_set_used_for_selection": false
+}

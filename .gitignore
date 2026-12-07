@@ -1,0 +1,19 @@
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Duplikat arsip handover (isi sudah lengkap di folder hermina_handover_bundle/)
+hermina_handover_bundle.zip
+
+# File soal/dokumen lokal
+TUGAS BESAR DEEP LEARNING.docx
+
+# OS & editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,26 @@
+{
+  "dataset_file": "/kaggle/input/datasets/pranatelyu/data-review-rs-hermina/Review_Hermina.csv",
+  "initial_rows": 5000,
+  "clean_rows": 3843,
+  "train_rows": 2690,
+  "validation_rows": 576,
+  "test_rows": 577,
+  "split_seed": 42,
+  "training_seeds": [
+    42,
+    123,
+    2026
+  ],
+  "selected_model": {
+    "selected_model": "indobert",
+    "augmentation": "aug",
+    "selected_experiment_id": "indobert_aug_seed2026",
+    "selection_metric": "mean_validation_macro_f1 across seeds",
+    "mean_validation_macro_f1": 0.6631458601143473,
+    "selected_seed_validation_macro_f1": 0.6704331827032711,
+    "test_set_used_for_selection": false
+  },
+  "model_checkpoint": "indobenchmark/indobert-base-p1",
+  "device": "cuda",
+  "gpu": "Tesla T4"
+}

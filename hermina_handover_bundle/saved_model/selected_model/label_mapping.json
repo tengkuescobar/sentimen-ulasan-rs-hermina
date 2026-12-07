@@ -1,0 +1,14 @@
+{
+  "id_to_label": {
+    "0": "Negative",
+    "1": "Neutral",
+    "2": "Positive"
+  },
+  "stars_to_label": {
+    "1": 0,
+    "2": 0,
+    "3": 1,
+    "4": 2,
+    "5": 2
+  }
+}

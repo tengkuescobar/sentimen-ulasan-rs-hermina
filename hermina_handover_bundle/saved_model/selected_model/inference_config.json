@@ -1,0 +1,7 @@
+{
+  "model_type": "indobert",
+  "checkpoint": "indobenchmark/indobert-base-p1",
+  "max_length": 192,
+  "num_classes": 3,
+  "use_augmentation": true
+}

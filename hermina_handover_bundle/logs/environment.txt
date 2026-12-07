@@ -1,0 +1,6 @@
+Python=3.13.16
+PyTorch=2.11.0+cu130
+Pandas=2.3.3
+Device=cuda
+CUDA=13.0
+GPU=Tesla T4
