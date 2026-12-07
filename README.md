@@ -47,8 +47,8 @@ UAS/
 1. **Clone repositori:**
    ```bash
    git lfs install
-   git clone <URL-REPOSITORI-GITHUB>
-   cd <NAMA-FOLDER-REPO>
+   git clone https://github.com/tengkuescobar/sentimen-ulasan-rs-hermina.git
+   cd sentimen-ulasan-rs-hermina
    ```
 2. **Pasang dependency (Python 3.11+ disarankan):**
    ```bash
